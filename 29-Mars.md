@@ -10,5 +10,5 @@ Post kör funktioner som vanligt
 *Gick gå igenom om hur javaskript fungerar, lärde nya saker med programmering
 
 # Vad ska jag göra nästa gång?
-*bcrypt
-*Authorization
+* bcrypt
+* Authorization
