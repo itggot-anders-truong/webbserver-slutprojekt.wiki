@@ -6,7 +6,7 @@ Javaskript skapar popup för errors och post kör funktioner som vanligt
 
 
 # Vad var svårt? / Vad hade jag problem med?
-*Gick gå igenom om hur javaskript fungerar, lärde nya saker med programmering
+* Gick gå igenom om hur javaskript fungerar men lärde nya saker med programmering
 
 # Vad ska jag göra nästa gång?
 * bcrypt
