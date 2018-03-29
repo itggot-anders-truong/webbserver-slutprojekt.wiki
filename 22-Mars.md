@@ -5,4 +5,3 @@
 * Köra upp Vagrant
 ## Vad ska jag göra nästa gång?
 * Login system
-#PRANK!!!
