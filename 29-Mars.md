@@ -2,8 +2,7 @@
 * Index sida
 * CSS
 * Ifall om lösenord matchar så körs POST, ifall om lösenord inte matchar så körs javaskript
-Javaskript skapar popup för errors
-Post kör funktioner som vanligt
+Javaskript skapar popup för errors och post kör funktioner som vanligt
 
 
 # Vad var svårt? / Vad hade jag problem med?
