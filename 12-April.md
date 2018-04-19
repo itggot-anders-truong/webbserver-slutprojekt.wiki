@@ -1,4 +1,3 @@
-# Template
 ## Vad har jag gjort?
 Register funktion
 Log in system
